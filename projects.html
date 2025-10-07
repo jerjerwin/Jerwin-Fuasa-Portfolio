@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects - Jerwin F. Fuasa</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      line-height: 1.6;
+      background: #e8f0fa;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      color: #2d3748;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    
+    .top-nav {
+      background: #2B6CB0; 
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav-container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .nav-menu {
+      display: flex;
+      list-style: none;
+      justify-content: center;
+    }
+
+    .nav-menu a {
+      display: block;
+      padding: 15px 25px;
+      font-weight: 500;
+      color: #fff;
+      border-bottom: 3px solid transparent;
+      transition: all 0.3s ease;
+      border-radius: 6px;
+    }
+
+    .nav-menu a:hover {
+      background: #3182ce;
+    }
+
+    .nav-menu a.active {
+      color: #fff;
+      border-bottom: 3px solid #fff;
+    }
+
+   
+    .main-content {
+      flex: 1;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 60px 20px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2.5em;
+      color: #2B6CB0;
+      margin-bottom: 40px;
+    }
+
+    .project-card {
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      border-left: 5px solid #2B6CB0;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      margin-bottom: 30px;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    }
+
+    .project-card h3 { 
+      margin-bottom: 15px; 
+      color: #2d3748; 
+      font-size: 1.6em; 
+    }
+    .project-card p { 
+      color: #4a5568; 
+      margin-bottom: 10px; 
+    }
+
+    .tech-tag {
+      background: #2B6CB0;
+      color: white;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.85em;
+      margin-right: 8px;
+      display: inline-block;
+      margin-top: 10px;
+    }
+
+   
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #fff;
+      font-size: 0.9em;
+      background: #2B6CB0; 
+      margin-top: auto;
+    }
+
+    footer a { color: #fff; }
+
+    @media (max-width: 768px) {
+      h1 { font-size: 2em; }
+      .nav-menu a { font-size: 14px; padding: 12px 15px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="top-nav">
+    <div class="nav-container">
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+
+  <div class="main-content">
+    <h1>My Projects</h1>
+
+  
+  
+    <div class="project-card">
+      <h3>Online Catering Reservation System with Service Customization for Paraiso Garden</h3>
+      <p><strong>Client:</strong> Paraiso Garden</p>
+      <p>
+        Developed an online catering reservation system that allows customers to book services, customize menus, select event packages, and manage reservations efficiently. The system streamlines communication between clients and service providers while generating detailed reports for management.
+      </p>
+      <p><strong>Technology Used:</strong></p>
+      <span class="tech-tag">HTML / CSS</span>
+      <span class="tech-tag">JavaScript</span>
+      <span class="tech-tag">Node.js</span>
+      <span class="tech-tag">MongoDB</span>
+    </div>
+  </div>
+
+
+  <footer>
+    © 2025 Jerwin F. Fuasa. All rights reserved.
+  </footer>
+</body>
+</html>

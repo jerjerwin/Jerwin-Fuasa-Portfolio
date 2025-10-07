@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Jerwin F. Fuasa</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      line-height: 1.6;
+      background: #e8f0fa; 
+      color: #2d3748;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    a { text-decoration: none; color: inherit; }
+
+    
+    .top-nav {
+      background: #2B6CB0; 
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav-container { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+
+    .nav-menu {
+      display: flex;
+      list-style: none;
+      justify-content: center;
+    }
+
+    .nav-menu a {
+      display: block;
+      padding: 15px 25px;
+      font-weight: 500;
+      color: #fff;
+      border-bottom: 3px solid transparent;
+      transition: all 0.3s ease;
+      border-radius: 6px;
+    }
+
+    .nav-menu a:hover { background: #3182ce; }
+    .nav-menu a.active { color: #fff; border-bottom: 3px solid #fff; }
+
+   
+    .main-content { max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+
+    h1 { text-align: center; margin-bottom: 30px; color: #2B6CB0; }
+    h2 { color: #2B6CB0; margin-bottom: 15px; }
+
+    
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr); 
+      gap: 25px;
+      margin-bottom: 40px;
+    }
+
+    @media (max-width: 768px) {
+      .contact-grid { grid-template-columns: 1fr; } 
+    }
+
+    .contact-card {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+    .contact-card:hover { transform: translateY(-5px); }
+
+    .contact-icon { font-size: 2.5em; color: #2B6CB0; margin-bottom: 10px; }
+    .contact-link { color: #2B6CB0; text-decoration: none; font-weight: 500; }
+    .contact-link:hover { text-decoration: underline; }
+
+   
+    form {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .form-group { margin-bottom: 20px; }
+    label { font-weight: 500; color: #2d3748; display: block; margin-bottom: 5px; }
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      border: 2px solid #e2e8f0;
+      border-radius: 6px;
+      font-size: 16px;
+    }
+    input:focus, textarea:focus { outline: none; border-color: #2B6CB0; }
+
+    button {
+      background: #2B6CB0;
+      color: #fff;
+      border: none;
+      padding: 12px 30px;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    button:hover { background: #3182ce; }
+
+   
+    footer {
+      background: #2B6CB0;
+      color: #fff;
+      text-align: center;
+      padding: 25px;
+      font-size: 0.9em;
+      margin-top: auto;
+    }
+    footer a { color: #fff; text-decoration: underline; }
+
+  </style>
+</head>
+<body>
+
+  <nav class="top-nav">
+    <div class="nav-container">
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="main-content">
+    <h1>Get in Touch</h1>
+
+    <div class="contact-grid">
+      <div class="contact-card">
+        <div class="contact-icon"> 💼 </div>
+        <h3>LinkedIn</h3>
+        <p>Connect with me professionally</p>
+        <a href="https://linkedin.com/in/jerwinfuasa" target="_blank" class="contact-link">View Profile</a>
+      </div>
+
+      <div class="contact-card">
+        <div class="contact-icon">📍</div>
+        <h3>Address</h3>
+        <p>San Antonio, Bulusan, Sorsogon</p>
+      </div>
+
+      <div class="contact-card">
+        <div class="contact-icon">📧</div>
+        <h3>Email</h3>
+        <a href="mailto:jerwinfuasa@gmail.com" class="contact-link">jerwinfuasa@gmail.com</a>
+      </div>
+
+      <div class="contact-card">
+        <div class="contact-icon">📱</div>
+        <h3>Phone</h3>
+        <a href="tel:09625923348" class="contact-link">0962 592 3348</a>
+      </div>
+    </div>
+
+    <form>
+      <h2>Send a Message</h2>
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" required>
+      </div>
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" required>
+      </div>
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" rows="5" placeholder="Your message here..." required></textarea>
+      </div>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+
+  <footer>
+    © 2025 Jerwin F. Fuasa | San Antonio, Bulusan, Sorsogon | 
+    <a href="mailto:jerwinfuasa@gmail.com">Email Me</a>
+  </footer>
+</body>
+</html>
